@@ -1,0 +1,16 @@
+[
+  {
+    "title": "ECAYOLOv8n-LC: An ECA Attention Enhanced YOLOv8n-seg with Lovasz-Hinge Loss and CautiousAdamW for Electronic Component Defect Instance Segmentation",
+    "venue": "CISAT 2026",
+    "status": "Accepted EI conference paper",
+    "authors": "Junhao Wen",
+    "role": "Sole Author",
+    "metrics": {
+      "mask_mAP_50": "79.28%",
+      "mask_mAP_50_95": "61.52%",
+      "parameters": "approximately 3.2M",
+      "single_image_latency": "approximately 8.4 ms"
+    },
+    "note": "Results are reported only within the original experimental environment."
+  }
+]

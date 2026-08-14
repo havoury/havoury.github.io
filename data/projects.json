@@ -1,0 +1,34 @@
+[
+  {
+    "name": "ECAYOLOv8n-LC",
+    "tier": "A",
+    "category": "Research",
+    "role": "Sole Author",
+    "summary": "Lightweight instance segmentation for electronic component defect detection based on YOLOv8n-seg.",
+    "keywords": ["Instance Segmentation", "YOLOv8n-seg", "ECA Attention", "Lovasz-Hinge", "CautiousAdamW"]
+  },
+  {
+    "name": "OpenHarmony + RK3566 Edge AI Face Recognition",
+    "tier": "A",
+    "category": "Edge AI",
+    "role": "Project Lead",
+    "summary": "Undergraduate innovation training project involving RK3566, OpenHarmony 5.0, OV5648, local inference, visualization, and logging.",
+    "keywords": ["OpenHarmony", "RK3566", "OV5648", "Edge AI", "Embedded AI"]
+  },
+  {
+    "name": "NTU AI Project: Book Price Prediction",
+    "tier": "B",
+    "category": "Machine Learning",
+    "role": "Participant",
+    "summary": "Machine learning and deep learning project during an NTU AI visiting program.",
+    "keywords": ["Pandas", "NLTK", "TensorFlow", "MLP", "LightGBM"]
+  },
+  {
+    "name": "Smart Community Microservices",
+    "tier": "C",
+    "category": "Software Engineering",
+    "role": "Project Lead",
+    "summary": "Engineering training project involving microservices, Redis, RabbitMQ, payment SDK integration, distributed transactions, and API design.",
+    "keywords": ["Spring Cloud Alibaba", "Redis", "RabbitMQ", "Distributed Transactions", "API Design"]
+  }
+]
