@@ -5,6 +5,7 @@
     "category": "Research",
     "role": "Sole Author",
     "summary": "Lightweight instance segmentation for electronic component defect detection based on YOLOv8n-seg.",
+    "status": "Cleaned public repository scaffold prepared locally; public release pending.",
     "keywords": ["Instance Segmentation", "YOLOv8n-seg", "ECA Attention", "Lovasz-Hinge", "CautiousAdamW"]
   },
   {
